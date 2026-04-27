@@ -1,3 +1,11 @@
+############################################################
+# Project: Provenance Monitor for Genomic Data
+# Filename: generate_JSON_files.R
+# Description: Simulates genomic provenance JSON files for testing
+# Author: Jordi Margalef
+# Date: 27-04-2026
+############################################################
+
 library(jsonlite)
 
 dir.create("json_data", showWarnings = FALSE)
@@ -8,17 +16,21 @@ set.seed(123)
 
 for (i in 1:100) {
 
-  # timestamps simulats (increments realistes)
+  # Randomized execution time window (start + variable offset)
   start <- as.POSIXct("2026-03-31 11:00:00") + sample(1:50000, 1)
+
+  # Variable pipeline duration (3–15 minutes)
   duration_min <- sample(3:15, 1)
   end <- start + duration_min * 60
 
+  # Random execution node (cluster variability)
   node <- sample(nodes, 1)
 
-  # probabilitat d'error (realista)
+  # Integrity check simulation (probabilistic outcomes)
   sha_ok <- runif(1) > 0.1
   seqfu_ok <- runif(1) > 0.15
 
+  # Simulated sequencing data size (2–4 GB range)
   file_size <- sample(seq(2e9, 4e9), 1)
 
   provenance <- list(
