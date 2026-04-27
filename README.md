@@ -52,5 +52,3 @@ shiny::runApp()
 
 ## Author
 Jordi-Elm Margalef Vendrell
-
-[Your Name]
