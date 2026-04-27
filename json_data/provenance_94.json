@@ -1,0 +1,61 @@
+{
+  "@context": "http://www.w3.org/ns/prov#",
+  "@id": "urn:uuid:000094",
+  "@type": "Activity",
+  "label": "Processament complet de mostra 94",
+  "startTime": "2026-03-31T13:15:18Z",
+  "endTime": "2026-03-31T13:27:18Z",
+  "executionNode": "cresselia",
+  "sourceDirectory": "/data/input/",
+  "destinationDirectory": "/data/output/sample_94",
+  "wasAssociatedWith": [
+    {
+      "@type": "SoftwareAgent",
+      "label": "seqfu",
+      "version": "1.21.0"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "sha256sum",
+      "version": "GNU coreutils 8.32"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "Nextflow pipeline fastq_prov",
+      "repository": "local",
+      "commitId": "commit_9860",
+      "revision": "dev"
+    },
+    {
+      "@id": "urn:person:salle_alumni",
+      "@type": "Person",
+      "label": "Usuari executor: salle_alumni",
+      "actedOnBehalfOf": {
+        "@id": "https://ror.org/01y990p52",
+        "@type": "Organization",
+        "label": "La Salle"
+      }
+    }
+  ],
+  "generated": [
+    {
+      "@type": "Entity",
+      "label": "Verificació SHA256",
+      "description": "Checksum validation",
+      "value": "sample_94: OK"
+    },
+    {
+      "@type": "Entity",
+      "label": "Verificació Seqfu",
+      "description": "FASTQ integrity check",
+      "value": "sample_94: WARNING"
+    },
+    {
+      "@type": "Entity",
+      "label": "FASTQ Files",
+      "totalSizeBytes": "2838263192",
+      "category": "Genomics",
+      "fileCount": "2"
+    }
+  ]
+}

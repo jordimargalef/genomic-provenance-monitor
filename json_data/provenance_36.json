@@ -1,0 +1,61 @@
+{
+  "@context": "http://www.w3.org/ns/prov#",
+  "@id": "urn:uuid:000036",
+  "@type": "Activity",
+  "label": "Processament complet de mostra 36",
+  "startTime": "2026-04-01T00:45:38Z",
+  "endTime": "2026-04-01T00:50:38Z",
+  "executionNode": "cresselia",
+  "sourceDirectory": "/data/input/",
+  "destinationDirectory": "/data/output/sample_36",
+  "wasAssociatedWith": [
+    {
+      "@type": "SoftwareAgent",
+      "label": "seqfu",
+      "version": "1.21.0"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "sha256sum",
+      "version": "GNU coreutils 8.32"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "Nextflow pipeline fastq_prov",
+      "repository": "local",
+      "commitId": "commit_5189",
+      "revision": "dev"
+    },
+    {
+      "@id": "urn:person:salle_alumni",
+      "@type": "Person",
+      "label": "Usuari executor: salle_alumni",
+      "actedOnBehalfOf": {
+        "@id": "https://ror.org/01y990p52",
+        "@type": "Organization",
+        "label": "La Salle"
+      }
+    }
+  ],
+  "generated": [
+    {
+      "@type": "Entity",
+      "label": "Verificació SHA256",
+      "description": "Checksum validation",
+      "value": "sample_36: OK"
+    },
+    {
+      "@type": "Entity",
+      "label": "Verificació Seqfu",
+      "description": "FASTQ integrity check",
+      "value": "sample_36: WARNING"
+    },
+    {
+      "@type": "Entity",
+      "label": "FASTQ Files",
+      "totalSizeBytes": "2933082226",
+      "category": "Metagenomics",
+      "fileCount": "2"
+    }
+  ]
+}
